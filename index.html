@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grégory de Marcus Bendo · Développeur full stack, mobile et IA · Kinshasa</title>
+<meta name="description" content="Portfolio de Grégory de Marcus Bendo (Grégoire Bendo Mputeya), développeur full stack à Kinshasa : web, mobile Flutter et React Native, automatisation IA, data science, bases de données et réseaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+:root{--bg:#f6f7f9;--sf:#fff;--ink:#0b1220;--mut:#566074;--line:#e2e6ec;--acc:#1f4fd8;--accs:#e8eefc;--on:#fff;--sh:0 14px 34px -18px rgba(11,18,32,.35);--serif:Fraunces,Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f1a;--sf:#111827;--ink:#eef1f7;--mut:#9aa6bb;--line:#222c3e;--acc:#7da2ff;--accs:#16213a;--on:#0a0f1a;--sh:0 14px 34px -18px rgba(0,0,0,.8)}}
+:root[data-theme="dark"]{--bg:#0a0f1a;--sf:#111827;--ink:#eef1f7;--mut:#9aa6bb;--line:#222c3e;--acc:#7da2ff;--accs:#16213a;--on:#0a0f1a;--sh:0 14px 34px -18px rgba(0,0,0,.8)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+.w{max-width:1040px;margin:0 auto;padding:0 max(22px,env(safe-area-inset-left))}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.12}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:41}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:18px;height:62px}
+.mono{font:600 19px var(--serif);text-decoration:none;border:1.5px solid var(--ink);border-radius:8px;padding:2px 9px}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{font-size:14.5px;font-weight:500;color:var(--mut);text-decoration:none;padding:8px 12px;border-radius:8px;white-space:nowrap;transition:color .2s,background .2s}
+.links a:hover,.links a[aria-current="true"]{color:var(--ink);background:var(--accs)}
+#th{flex:none;width:38px;height:38px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:10px;cursor:pointer;font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 15px var(--sans);padding:12px 20px;border-radius:10px;border:1px solid var(--line);background:var(--sf);color:var(--ink);text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh);border-color:var(--acc)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.hero{position:relative;padding:clamp(52px,9vw,110px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 70%),linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;-webkit-mask:linear-gradient(#000 35%,transparent);mask:linear-gradient(#000 35%,transparent);opacity:.7}
+.hg{position:relative;display:grid;gap:44px;align-items:end}
+@media(min-width:880px){.hg{grid-template-columns:1.5fr 1fr}}
+h1{font-size:clamp(40px,7.2vw,78px)}
+.civ{color:var(--mut);margin:14px 0 0;font-size:15px}
+.role{font-size:clamp(17px,2.4vw,21px);margin:22px 0 0;font-weight:500}
+.hero p.d{max-width:56ch;color:var(--mut);margin:14px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--sh)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stats b{display:block;font:600 36px/1 var(--serif);color:var(--acc)}
+.stats span{font-size:13px;color:var(--mut);line-height:1.3;display:block;margin-top:6px}
+.card hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.card p{margin:0;font-size:14.5px;color:var(--mut)}
+section{padding:clamp(56px,8vw,92px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4.6vw,40px)}
+.lede{color:var(--mut);max-width:60ch;margin:12px 0 30px}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.filt button{font:500 14px var(--sans);padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--sf);color:var(--mut);cursor:pointer;transition:all .2s}
+.filt button:hover{color:var(--ink);border-color:var(--acc)}
+.filt button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;gap:16px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:700px){.g3{grid-template-columns:repeat(3,1fr)!important}}
+.item{display:flex;flex-direction:column;gap:8px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--sf);transition:transform .25s,box-shadow .25s,border-color .25s}
+.item:hover{transform:translateY(-4px);box-shadow:var(--sh);border-color:var(--acc)}
+.item h3{font-size:21px}.item p{margin:0;color:var(--mut);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:99px;background:var(--accs);color:var(--acc)}
+.tag.o{background:none;border:1px solid var(--line);color:var(--mut)}
+.item a.go{margin-top:auto;padding-top:6px;font-weight:500;font-size:15px;color:var(--acc);text-decoration:none}
+.item a.go:hover{text-decoration:underline}
+.sub{font:600 22px var(--serif);margin:42px 0 14px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--sf);margin-bottom:10px;transition:border-color .2s}
+details[open]{border-color:var(--acc)}
+summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;gap:14px;align-items:center;justify-content:space-between;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--acc);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+summary small{display:block;color:var(--mut);font-weight:400;font-size:14px}
+details .in{padding:0 22px 20px;color:var(--mut)}
+details ul{margin:8px 0 0;padding-left:18px}details li{margin:3px 0}
+.sk{display:grid;gap:6px 30px;padding:20px 0;border-top:1px solid var(--line)}
+@media(min-width:760px){.sk{grid-template-columns:220px 1fr}}
+.sk h3{font:600 19px var(--sans)}
+.ct{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+footer{padding:30px 0 52px;border-top:1px solid var(--line);color:var(--mut);font-size:14.5px}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="mono" href="#haut" aria-label="Accueil">GB</a>
+<div class="links"><a href="#projets">Projets</a><a href="#domaines">Domaines</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+<button id="th" type="button" aria-label="Changer de thème">◐</button></div></nav>
+<header class="hero" id="haut"><div class="w hg"><div>
+<h1>Grégory de Marcus Bendo</h1>
+<p class="civ">Grégoire Bendo Mputeya à l’état civil · Kinshasa, RD Congo</p>
+<p class="role">Développeur full stack · Mobile · Automatisation IA · Data science</p>
+<p class="d">Je conçois et je mets en ligne des sites, des applications mobiles et des automatisations par IA, de la base de données à l’interface. J’interviens aussi sur les systèmes et les réseaux.</p>
+<div class="acts"><a class="btn p" href="#projets">Voir mes projets</a><a class="btn" href="#parcours">Mon parcours</a><a class="btn" href="#contact">Me contacter</a></div>
+</div>
+<aside class="card"><div class="stats"><div><b data-n="12">0</b><span>projets</span></div><div><b data-n="6">0</b><span>domaines d’intervention</span></div><div><b data-n="4">0</b><span>langues parlées</span></div></div><hr><p>Disponible pour des missions : sites web, applications mobiles, automatisation, analyse de données.</p></aside>
+</div></header>
+<main>
+<section id="projets"><div class="w"><h2 class="rv">Projets</h2><p class="lede rv">Des réalisations livrées en ligne et des travaux en cours, classés par domaine.</p>
+<div class="filt rv" id="filt" role="group" aria-label="Filtrer les projets"></div><div class="grid" id="pj"></div></div></section>
+<section id="domaines"><div class="w"><h2 class="rv">Domaines d’intervention</h2><p class="lede rv">Six rôles que j’ai tenus, selon les projets et les besoins.</p><div class="grid g3" id="dm"></div></div></section>
+<section id="parcours"><div class="w"><h2 class="rv">Parcours</h2><p class="lede rv">Une formation scientifique, complétée par des stages professionnels et de nombreuses formations techniques. Touchez une ligne pour le détail.</p>
+<h3 class="sub">Diplômes</h3><div id="dp"></div>
+<h3 class="sub">Stages professionnels et expériences</h3><div id="ex"></div>
+<h3 class="sub">Formations complémentaires</h3><div class="tags" id="fm"></div></div></section>
+<section id="competences"><div class="w"><h2 class="rv">Compétences</h2><div id="sk" style="margin-top:26px"></div></div></section>
+<section id="contact"><div class="w"><h2 class="rv">Contact</h2><p class="lede rv">Un site, une application, une automatisation ou une analyse à réaliser ? Écrivez-moi, je réponds vite.</p>
+<div class="ct rv"><a class="btn p" href="https://wa.me/243823237963?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="mailto:gregorybendomputeya@gmail.com?subject=Contact%20depuis%20votre%20portfolio">E-mail</a><button class="btn" id="cp" type="button">Copier l’adresse e-mail</button>
+<a class="btn" href="https://www.linkedin.com/in/gr%C3%A9goire-bendo-b23106458" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Greg_D_roger" target="_blank" rel="noopener">GitHub</a></div></div></section>
+</main>
+<footer><div class="w">© Grégoire Bendo Mputeya, connu sous le nom de Grégory de Marcus Bendo · Kinshasa</div></footer>
+<script>
+var d=document,$=function(i){return d.getElementById(i)};d.documentElement.classList.add("js");
+function el(t,c,x){var e=d.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+var CAT={mobile:"Mobile",web:"Web",sys:"Systèmes de gestion",ia:"Données et IA"},
+PJ=[["TPC nos services","mobile","Une application qui relie les gens aux services dont ils ont besoin : femmes de ménage, nounous, chauffeurs, garçons de chambre, cleaners, cuisiniers, mécaniciens."],
+["IBM Media","mobile","Application mobile réalisée en équipe.","","Collaboration"],
+["Lingala Chat","mobile","Projet de conversation en lingala, pour rapprocher la langue du numérique.","","Collaboration"],
+["Éditions Snaok","web","Maison d’édition de Kinshasa : catalogue, fiches livres, commande par WhatsApp, suivi de commande et administration privée.","https://www.editions-snaok.com","En ligne"],
+["MS Technique","web","Site web dont j’ai co-conçu la réalisation.","https://mstechnique.com","Collaboration"],
+["Pisho","web","Transport, vente et achat de minerais, avec contact direct par WhatsApp."],
+["Créances aéronautiques et domaniales","sys","Conception et réalisation d’un système d’information informatisé pour la gestion des créances aéronautiques et domaniales."],
+["Fiches de paie","sys","Travail de fin de cycle : gestion et automatisation des fiches de paie d’un centre de formation professionnelle."],
+["C-School","sys","Gestion et management d’une école.","","Sur GitHub"],
+["Évaluation des notes","sys","Gestion et évaluation des notes des élèves.","","Sur GitHub"],
+["Analyses sismiques","ia","Projet de data science sur des données sismiques.","","Bientôt publié"],
+["Analyses de données","ia","Autres projets d’analyse et de modélisation, en préparation.","","Sur GitHub"]],
+DM=[["Software engineering","Conception et développement d’applications web et mobiles, de l’analyse du besoin à la mise en ligne."],["DevOps","Mise en ligne, hébergement, gestion de versions avec GitHub et automatisation des tâches répétitives."],["Administration de bases de données","Modélisation, requêtes SQL, sauvegardes et migrations avec MySQL."],["Administration réseau","Réseaux locaux et Ethernet, câblage UTP, configuration des messageries, dépannage à distance."],["Développement mobile","Applications Flutter et React Native, et applications Java J2ME."],["Coaching Python","Accompagnement de débutants jusqu’au niveau avancé en Python, au centre FLC."]],
+DP=[["Diplôme d’État","EDAP/UPN · option sciences · 2023",["Formation scientifique complète, base de ma démarche d’analyse et de résolution de problèmes."]],["Leadership et management","IBM Business certification · 2023",["Gestion d’équipe, organisation et priorités."]]],
+EX=[["Consultant informatique","METTELSAT · stage professionnel",["Analyse des besoins","Conception et implantation de systèmes","Mise en œuvre de procédures","Recommandations sur des problèmes informatiques variés"]],
+["Stage professionnel et coaching Python","Centre de formation FLC, Mont-Ngafula",["Stage en informatique et en réseaux","Coach Python, jusqu’au niveau avancé","Formation de personnes à l’outil informatique"]],
+["Technicien informatique","Centre FODAMAT · stage professionnel",["Installation de matériel et de consommables informatiques","Gestion de services"]],
+["Gestionnaire","Hôtel Chez Ya Kaba",["Gestion d’un établissement hôtelier","Organisation, coordination et travail sous pression"]]],
+FM=["Java : Swing, JDBC, J2ME","Cisco IT Essentials, CCNA, CCNP","PHP, HTML, CSS, JavaScript, web design","Cybersécurité","Windows, Linux, macOS","Windows Server et Linux","Microsoft Office","Maintenance d’ordinateurs et réseaux"],
+SK=[["Mobile","Flutter, React Native, Java J2ME"],["Web","PHP, MySQL, JavaScript, HTML, CSS, API"],["IA et données","Automatisation IA, data science, machine learning, deep learning, Python"],["Systèmes et réseaux","Linux, Windows et serveurs, réseaux LAN et Ethernet, cybersécurité, dépannage à distance"],["Langues","Français et lingala : très bien. Anglais et espagnol : niveau moyen."],["Atouts","Esprit d’équipe, sens de l’organisation, communication, résolution de problèmes, travail sous pression"]];
+function card(p){var c=el("article","item rv"),t=el("div","tags");t.appendChild(el("span","tag",CAT[p[1]]));if(p[4])t.appendChild(el("span","tag o",p[4]));c.appendChild(t);c.appendChild(el("h3","",p[0]));c.appendChild(el("p","",p[2]));if(p[3]){var a=el("a","go","Voir le site →");a.href=p[3];a.target="_blank";a.rel="noopener";c.appendChild(a)}return c}
+function show(k){var g=$("pj");g.textContent="";PJ.filter(function(p){return k==="all"||p[1]===k}).forEach(function(p){var c=card(p);g.appendChild(c);requestAnimationFrame(function(){c.classList.add("in")})});[].forEach.call($("filt").children,function(b){b.setAttribute("aria-pressed",b.dataset.k===k)})}
+[["all","Tous"]].concat(Object.keys(CAT).map(function(k){return[k,CAT[k]]})).forEach(function(c){var b=el("button","",c[1]);b.type="button";b.dataset.k=c[0];b.onclick=function(){show(c[0])};$("filt").appendChild(b)});show("all");
+DM.forEach(function(m){var c=el("article","item rv");c.appendChild(el("h3","",m[0]));c.appendChild(el("p","",m[1]));$("dm").appendChild(c)});
+function acc(id,L){L.forEach(function(r){var x=el("details","rv"),s=el("summary"),h=el("span");h.appendChild(document.createTextNode(r[0]));h.appendChild(el("small","",r[1]));s.appendChild(h);x.appendChild(s);var n=el("div","in"),u=el("ul");r[2].forEach(function(i){u.appendChild(el("li","",i))});n.appendChild(u);x.appendChild(n);$(id).appendChild(x)})}
+acc("dp",DP);acc("ex",EX);FM.forEach(function(f){$("fm").appendChild(el("span","tag o",f))});
+SK.forEach(function(s){var r=el("div","sk rv");r.appendChild(el("h3","",s[0]));r.appendChild(el("span","",s[1]));$("sk").appendChild(r)});
+// apparition au défilement
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});[].forEach.call(d.querySelectorAll(".rv"),function(e){io.observe(e)});
+// lien actif du menu
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)[].forEach.call(d.querySelectorAll(".links a"),function(a){a.setAttribute("aria-current",a.getAttribute("href")==="#"+e.target.id)})})},{rootMargin:"-45% 0px -50% 0px"});[].forEach.call(d.querySelectorAll("section"),function(s){so.observe(s)});
+// compteurs
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;[].forEach.call(d.querySelectorAll("[data-n]"),function(b){var n=+b.dataset.n,t0=performance.now();if(rm){b.textContent=n;return}(function f(t){var p=Math.min((t-t0)/900,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});
+// thème et copie
+$("th").onclick=function(){var r=d.documentElement,dk=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dk?"light":"dark"};
+$("cp").onclick=function(){var b=$("cp"),m="gregorybendomputeya@gmail.com";function ok(){b.textContent="Adresse copiée";setTimeout(function(){b.textContent="Copier l’adresse e-mail"},2000)}if(navigator.clipboard)navigator.clipboard.writeText(m).then(ok,function(){location.href="mailto:"+m});else location.href="mailto:"+m};
+</script>
+</body>
+</html>
